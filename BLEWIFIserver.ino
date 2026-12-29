@@ -71,8 +71,8 @@ const char* password1 = "12345678";
 #define API_KEY "AIzaSyAF4XtRd1wDIgY588T4WcqlZvm2FCnYvFE"
 
 // Enter Authorized Email and Password
-#define USER_EMAIL "gauraw.kumar@laitkor.com"
-#define USER_PASSWORD "Laitkor@123"
+#define USER_EMAIL "gauraw.kumar@xyz.com"
+#define USER_PASSWORD "xyz@123"
 
 // Enter Firebase storage bucket ID
 #define STORAGE_BUCKET_ID "esp32ecwid.appspot.com"          
@@ -643,8 +643,8 @@ bool WiFi_Connected = false;                //Flag raised if WiFi is successfull
 #define API_KEY "AIzaSyAF4XtRd1wDIgY588T4WcqlZvm2FCnYvFE"
 
 // ENter Authorized Email and Password
-#define USER_EMAIL "gauraw.kumar@laitkor.com"
-#define USER_PASSWORD "Laitkor@123"
+#define USER_EMAIL "gauraw.kumar@xyz.com"
+#define USER_PASSWORD "xyz@123"
 
 // Enter Firebase storage bucket ID
 #define STORAGE_BUCKET_ID "esp32ecwid.appspot.com"          
